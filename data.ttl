@@ -1,0 +1,11 @@
+@prefix ex: <https://example.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+ex:Book1
+    dcterms:title "The Great Gatsby"@en ;
+    dcterms:creator ex:Author1 ;
+    ex:publicationYear "1925"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+ex:Author1
+    foaf:name "F. Scott Fitzgerald" .

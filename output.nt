@@ -1,0 +1,4 @@
+<https://example.org/Book1> <http://purl.org/dc/terms/title> "The Great Gatsby"@en .
+<https://example.org/Book1> <http://purl.org/dc/terms/creator> <https://example.org/Author1> .
+<https://example.org/Book1> <https://example.org/publicationYear> "1925"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<https://example.org/Author1> <http://xmlns.com/foaf/0.1/name> "F. Scott Fitzgerald" .
